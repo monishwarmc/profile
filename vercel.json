@@ -2,8 +2,8 @@
   "redirects": [
     {
       "source": "/:path*",
-      "destination": "monishwar.vercel.app/:path*",
-      "permanent": true
+      "destination": "https://monishwar.vercel.app/:path*",
+      "permanent": false
     }
   ]
 }
