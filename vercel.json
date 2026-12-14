@@ -3,7 +3,7 @@
     {
       "source": "/:path*",
       "destination": "https://monishwar.vercel.app/:path*",
-      "permanent": false
+      "permanent": true
     }
   ]
 }
